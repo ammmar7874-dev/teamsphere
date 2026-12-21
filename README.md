@@ -122,5 +122,3 @@ Pattern inspiration: ixartz/SaaS-Boilerplate multi-tenancy patterns (MIT). Origi
 ## License
 
 MIT © 2026 Muhammad Ammar Amjad. See [LICENSE](LICENSE).
-
-Pattern inspiration: ixartz/SaaS-Boilerplate multi-tenancy patterns (MIT). Original code; no source copied.
